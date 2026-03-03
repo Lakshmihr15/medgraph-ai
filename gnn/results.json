@@ -1,0 +1,8 @@
+{
+  "model": "MedicalGAT (3-layer GAT, 8 attention heads)",
+  "dataset": "OGB BioKG",
+  "test_auc": 0.9933,
+  "test_ap": 0.9922,
+  "epochs": 150,
+  "parameters": 175489
+}
