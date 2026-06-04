@@ -20,7 +20,7 @@ tokenizer.pad_token = tokenizer.eos_token
 base = AutoModelForCausalLM.from_pretrained(
     MODEL, quantization_config=bnb, device_map="auto"
 )
-model = PeftModel.from_pretrained(base, ADAPTER)
+model = PeftModel.from_pretrained(base, ADAPTER
 model.config.use_cache = True
 model.eval()
 print("Model ready!")
